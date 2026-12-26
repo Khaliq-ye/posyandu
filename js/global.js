@@ -417,7 +417,6 @@ function mulai() {
   });
 })();;;
 
-/* HP: tabbar tetap di bawah (tertutup keyboard), tidak ikut naik saat keyboard muncul */
 (function () {
   var bar = document.querySelector(".tabbar");
   if (!bar || !window.matchMedia("(pointer: coarse)").matches) return;

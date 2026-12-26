@@ -67,13 +67,11 @@ html:has(#idc-sheet.idc-on),body:has(#idc-sheet.idc-on){overflow:hidden;overscro
 }
 @media (prefers-reduced-motion:reduce){#idc-sheet{transition:none}}
 
-/* ── Ringkasan ── */
 .idc-root{--idc-bottom-space:170px}
 .ringkas{position:fixed;left:12px;right:12px;bottom:110px;max-width:420px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;z-index:5;font-family:system-ui,sans-serif}
 .ringkas div{padding:8px;border-radius:12px;text-align:center;font-size:12px;background:var(--permukaan);color:var(--teks);border:1px solid var(--garis)}
 .ringkas b{display:block;font-size:20px}
 
-/* ── Halaman kelola ── */
 .kelola{max-width:640px;margin:0 auto;padding:68px 16px 24px;font-family:system-ui,sans-serif;color:var(--teks)}
 .kelola h1{font-size:22px;margin:0 0 4px}
 .kelola .catatan,#pesan{font-size:13px;color:var(--redup)}
@@ -91,7 +89,6 @@ html:has(#idc-sheet.idc-on),body:has(#idc-sheet.idc-on){overflow:hidden;overscro
 .kelola td button{margin:6px 8px 0 0}
 .kelola td.kosong{text-align:center;color:var(--redup)}
 
-/* ── Tampilan web/laptop (HP tetap seperti di atas) ── */
 @media screen and (min-width:900px){
   .idc-root{--idc-bottom-space:100px}
   .ringkas{left:40px;right:auto;bottom:auto;top:50%;translate:0 -50%;width:200px;margin:0;grid-template-columns:1fr;gap:12px}

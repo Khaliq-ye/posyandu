@@ -17,7 +17,6 @@
 
   function geser(y) { return "translate3d(0," + y.toFixed(2) + "px,0)"; }
 
-  /* Cara 1: browser yang menggerakkan sendiri mengikuti scroll (paling mulus) */
   if (window.ScrollTimeline) {
     var timeline = new ScrollTimeline({ source: document.documentElement });
     var animasi = [];
@@ -216,7 +215,7 @@
   NAMA.forEach(function (n) { if (n !== "index") muat(n); });
   tampil(awalan, false);
 })();
-/* ── Isi beranda: tombol Lihat Semua Jadwal ── */
+
 (function () {
   var $ = function (i) { return document.getElementById(i); };
   if (!$("semua-jadwal")) return;
@@ -231,12 +230,10 @@
 
 })();
 
-/* Data beranda dari Supabase */
 (function () {
   var $ = function (i) { return document.getElementById(i); };
   if (!window.db || !$("jadwal-dekat")) return;
 
-  // textContent dipakai agar isi database tidak dibaca sebagai HTML
   function buat(tag, teks, kelas) {
     var el = document.createElement(tag);
     if (teks) el.textContent = teks;

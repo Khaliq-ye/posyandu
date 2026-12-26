@@ -31,7 +31,6 @@
   });
 })();
 
-/* Menu grigi, dipakai di semua halaman admin */
 (function () {
   var tombol = document.getElementById("idc-gbtn"), isi = document.getElementById("idc-menu");
   if (!tombol || !isi) return;
