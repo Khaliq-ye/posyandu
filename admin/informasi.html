@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="stylesheet" href="../css/admin.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teks Berjalan</title>
+</head>
+<body class="background">
+
+<div class="idc-root"><div id="idc-gear">
+  <button id="idc-gbtn" aria-label="Pengaturan" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <div id="idc-menu" hidden><button type="button" onclick="location.href='galeri.html'">Foto kegiatan</button><button type="button" onclick="location.href='dusun.html'">Daftar dusun</button><button type="button" onclick="location.href='layanan.html'">Daftar layanan</button><button id="idc-logout">Keluar</button></div>
+</div></div>
+<main class="kelola" data-kelola="informasi">
+    <h1>Teks Berjalan</h1>
+    <form id="form-kelola">
+        <label>Teks<textarea name="teks" rows="2" required></textarea></label>
+        <label>Ditampilkan<select name="aktif"><option>Ya</option><option>Tidak</option></select></label>
+        <div class="aksi"><button type="submit">Simpan</button><button type="button" id="batal">Batal</button></div>
+    </form>
+    <p id="pesan" role="status"></p>
+    <table><thead><tr><th>Teks</th><th>Ditampilkan</th><th>Aksi</th></tr></thead><tbody id="isi"></tbody></table>
+</main>
+
+    <nav class="tabbar"></nav>
+    <script src="../js/global.js"></script>
+    <script src="../js/langit.js"></script>
+    <script src="../js/supabase.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+</html>

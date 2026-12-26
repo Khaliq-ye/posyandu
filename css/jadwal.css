@@ -1,0 +1,41 @@
+.jadwal{max-width:900px;margin:0 auto;padding:72px 16px 24px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--teks)}
+.jadwal h1{margin:0 0 16px;font-size:24px}
+.filter{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.filter label{display:grid;gap:5px;font-size:13px}
+.filter select,.filter button{font:inherit;font-size:15px;width:100%;padding:11px;border-radius:12px;border:1px solid var(--garis);background:var(--permukaan);color:var(--teks)}
+.filter button{font-weight:600;cursor:pointer;border-radius:999px}
+.filter #cetak{background:var(--aksen);border-color:var(--aksen);color:#14213d}
+.jadwal table,.jadwal tbody,.jadwal tr,.jadwal td{display:block}
+.jadwal thead{display:none}
+.jadwal tr{margin-bottom:10px;padding:12px 14px;border-radius:14px;border:1px solid var(--garis);background:var(--permukaan)}
+.jadwal td{padding:3px 0;overflow-wrap:anywhere}
+.jadwal td::before{content:attr(data-label) ": ";color:var(--redup)}
+#info-jadwal{text-align:center;color:var(--redup)}
+#info-jadwal:empty{display:none}
+
+@media (min-width:700px){
+  .filter{grid-template-columns:1fr 1fr auto auto;align-items:end}
+  .jadwal table{display:table;width:100%;border-collapse:collapse}
+  .jadwal thead{display:table-header-group}
+  .jadwal tbody{display:table-row-group}
+  .jadwal tr{display:table-row;margin:0;padding:0;background:none}
+  .jadwal th,.jadwal td{display:table-cell;padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--garis)}
+  .jadwal td::before{content:none}
+}
+
+@media print{
+  .tabbar,#mode-toggle,.filter{display:none!important}
+  html,body{background:#fff!important;padding:0!important}
+  .jadwal{max-width:none;padding:0;color:#000}
+  .jadwal table{display:table;width:100%;border-collapse:collapse;font-size:12px}
+  .jadwal thead{display:table-header-group}
+  .jadwal tbody{display:table-row-group}
+  .jadwal tr{display:table-row;background:none;break-inside:avoid}
+  .jadwal th,.jadwal td{display:table-cell;padding:6px;border:1px solid #000;text-align:left;vertical-align:top}
+  .jadwal td::before{content:none}
+}
+
+@media screen and (min-width:900px){
+  .jadwal{max-width:1100px;padding:84px 32px 24px}
+  .jadwal h1{font-size:32px}
+}
