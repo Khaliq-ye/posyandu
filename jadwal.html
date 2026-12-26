@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="stylesheet" href="css/jadwal.css">
+    <link rel="stylesheet" href="css/global.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal</title>
+</head>
+<body class="background">
+
+    <main class="jadwal">
+        <h1>Jadwal Posyandu</h1>
+        <div class="filter">
+            <label>Dusun<select id="f-dusun"><option value="">Semua dusun</option></select></label>
+            <label>Bulan<select id="f-bulan"><option value="">Semua bulan</option></select></label>
+            <button type="button" id="reset">Reset Filter</button>
+            <button type="button" id="cetak">Cetak Jadwal</button>
+        </div>
+        <table>
+            <thead><tr><th>Tanggal</th><th>Jam</th><th>Posyandu</th><th>Dusun</th><th>Layanan</th><th>Keterangan</th></tr></thead>
+            <tbody id="tabel-jadwal"></tbody>
+        </table>
+        <p id="info-jadwal" role="status">Memuat jadwal…</p>
+    </main>
+
+    <nav class="tabbar"></nav>
+    <script src="js/global.js"></script>
+    <script src="js/langit.js"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/jadwal.js"></script>
+</body>
+</html>
