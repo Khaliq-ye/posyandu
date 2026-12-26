@@ -89,7 +89,7 @@ function pilihanTema() {
 function warnaBar() {
   const p = pilihanTema();
   const d = new Date();
-  const j = p === "terang" ? 12 : p === "gelap" ? 0 : d.getHours() + d.getMinutes() / 60;
+  const j = document.documentElement.getAttribute("data-tema") === "gelap" ? 0 : 12;
   let g;
   if (j < 5 || j >= 19.5) g = 1;
   else if (j < 8) g = (8 - j) / 3;
@@ -432,3 +432,14 @@ function mulai() {
     else { bar.style.marginBottom = ""; tinggi = window.innerHeight; }
   });
 })();
+
+;document.body.insertAdjacentHTML("beforeend",
+  '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' +
+  '<filter id="garis-tabbar" x="-5%" y="-20%" width="110%" height="140%" color-interpolation-filters="sRGB">' +
+  '<feMorphology in="SourceAlpha" operator="dilate" radius="2" result="tebal"/>' +
+  '<feFlood flood-color="#ff7a1a"/>' +
+  '<feComposite in2="tebal" operator="in"/>' +
+  '<feComposite in2="SourceAlpha" operator="out" result="garis"/>' +
+  '<feComponentTransfer in="SourceGraphic" result="isi"><feFuncA type="linear" slope="1"/></feComponentTransfer>' +
+  '<feMerge><feMergeNode in="isi"/><feMergeNode in="garis"/></feMerge>' +
+  '</filter></svg>');

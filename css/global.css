@@ -431,12 +431,9 @@ body:has(section[data-halaman="index"]:not([hidden]))>.langit{display:none}
   --garis-bar: #ff7a1a;
   --tebal-bar: 2px;
 }
+
 .tabbar .goo {
-  filter:
-    drop-shadow(var(--tebal-bar) 0 0 var(--garis-bar))
-    drop-shadow(calc(var(--tebal-bar) * -1) 0 0 var(--garis-bar))
-    drop-shadow(0 var(--tebal-bar) 0 var(--garis-bar))
-    drop-shadow(0 calc(var(--tebal-bar) * -1) 0 var(--garis-bar));
+  filter: url(#garis-tabbar);
 }
 
 .tabbar.mini .bubble.active {
