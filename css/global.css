@@ -438,3 +438,7 @@ body:has(section[data-halaman="index"]:not([hidden]))>.langit{display:none}
     drop-shadow(0 var(--tebal-bar) 0 var(--garis-bar))
     drop-shadow(0 calc(var(--tebal-bar) * -1) 0 var(--garis-bar));
 }
+
+.tabbar.mini .bubble.active {
+  box-shadow: none;
+}
