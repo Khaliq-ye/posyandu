@@ -440,6 +440,6 @@ function mulai() {
   '<feFlood flood-color="#ff7a1a"/>' +
   '<feComposite in2="tebal" operator="in"/>' +
   '<feComposite in2="SourceAlpha" operator="out" result="garis"/>' +
-  '<feComponentTransfer in="SourceGraphic" result="isi"><feFuncA type="linear" slope="1"/></feComponentTransfer>' +
+  '<feComponentTransfer in="SourceGraphic" result="isi"><feFuncA type="linear" slope="0.6"/></feComponentTransfer>' +
   '<feMerge><feMergeNode in="isi"/><feMergeNode in="garis"/></feMerge>' +
   '</filter></svg>');

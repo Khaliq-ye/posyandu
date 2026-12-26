@@ -434,6 +434,16 @@ body:has(section[data-halaman="index"]:not([hidden]))>.langit{display:none}
 
 .tabbar .goo {
   filter: url(#garis-tabbar);
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .tabbar .tab:not(.active):not(.play):hover {
+    color: var(--tab-teks, #fff);
+  }
+  .tabbar .tab:hover svg {
+    color: #ff7a1a;
+  }
 }
 
 .tabbar.mini .bubble.active {
