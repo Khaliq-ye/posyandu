@@ -14,7 +14,7 @@
 body{margin:0}
 html{overscroll-behavior-y:none;-webkit-text-size-adjust:100%}
 body{overscroll-behavior-y:none}
-.hero{position:relative;height:100vh;height:100dvh;overflow:hidden;contain:paint;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
+.hero{position:relative;height:100vh;height:100svh;overflow:hidden;contain:paint;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
 .layer{position:absolute;left:0;right:0;bottom:0;width:100%;will-change:transform;transform:translate3d(0,0,0);backface-visibility:hidden;pointer-events:none}
 .layer svg{display:block;width:100%;height:100%}
 .moon{left:var(--bulan-x,50%);right:auto;bottom:auto;top:var(--bulan-y,20%);width:clamp(70px,16vw,150px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff7e0,#ffd9a0);box-shadow:0 0 60px 20px rgba(255,200,140,.35);--s:1.00}
@@ -49,7 +49,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
 section[data-halaman="index"]{isolation:isolate}
 section[data-halaman="index"]::before{content:"";position:fixed;top:0;left:0;width:100%;height:100lvh;z-index:-2;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
 .hero{background:none}
-.bintang{position:fixed;top:-220px;left:0;width:100%;height:calc(100lvh + 220px);z-index:-1;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#fff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#fff,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(1px 1px at 300px 90px,#fff,transparent);background-size:320px 220px;opacity:var(--bintang,.9)}
+.bintang{will-change:transform;position:fixed;top:-220px;left:0;width:100%;height:calc(100lvh + 220px);z-index:-1;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#fff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#fff,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(1px 1px at 300px 90px,#fff,transparent);background-size:320px 220px;opacity:var(--bintang,.9)}
 
 @media (max-width:600px){
   .m1{bottom:6vh}
