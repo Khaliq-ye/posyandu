@@ -7,8 +7,11 @@
   if (window.matchMedia("(pointer: coarse)").matches) {
     var langit = document.querySelector(".langit"), lebar = 0, tinggi = 0;
     var kunci = function () {
-      if (window.innerWidth !== lebar) { lebar = window.innerWidth; tinggi = 0; }
-      if (window.innerHeight > tinggi) { tinggi = window.innerHeight; langit.style.setProperty("--tinggi-langit", tinggi + "px"); }
+      if (window.innerWidth === lebar) return;
+      lebar = window.innerWidth;
+      langit.style.removeProperty("--tinggi-langit");
+      tinggi = langit.offsetHeight;   // sama dengan tinggi latar Beranda (100svh)
+      langit.style.setProperty("--tinggi-langit", tinggi + "px");
     };
     window.addEventListener("resize", kunci);
     kunci();

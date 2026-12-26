@@ -47,13 +47,13 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none}
 @keyframes ajak{50%{transform:translateY(-3px)}}
 
 section[data-halaman="index"]{isolation:isolate}
-section[data-halaman="index"]::before{content:"";position:fixed;top:0;left:0;width:100%;height:100lvh;z-index:-2;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
+section[data-halaman="index"]::before{content:"";position:fixed;top:0;left:0;width:100%;height:100vh;height:100svh;z-index:-2;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
 .hero{background:none}
 .bintang{will-change:transform;position:fixed;top:-220px;left:0;width:100%;height:calc(100lvh + 220px);z-index:-1;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#fff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#fff,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(1px 1px at 300px 90px,#fff,transparent);background-size:320px 220px;opacity:var(--bintang,.9)}
 
 @media (max-width:600px){
-  .m1{bottom:6vh}
-  .m2{bottom:6vh}
+  .m1{bottom:6vh;bottom:6svh}
+  .m2{bottom:6vh;bottom:6svh}
   .m1::after,.m2::after{content:"";position:absolute;top:calc(100% - 1px);left:-100%;width:300%;height:50vh;background:currentColor}
 }
 /* ── Teks berjalan ── */

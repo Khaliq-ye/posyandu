@@ -415,7 +415,7 @@ html[data-tema="gelap"] #mode-toggle{background:#fff6ec;color:#14213d;border-col
 .kelola td img{width:96px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;vertical-align:middle}
 
 /* ── Latar waktu Profile: ukuran sama persis dengan hero Beranda ── */
-.langit{position:fixed;top:0;left:0;width:100%;height:100vh;height:var(--tinggi-langit,100lvh);overflow:hidden;pointer-events:none;z-index:0;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
+.langit{position:fixed;top:0;left:0;width:100%;height:100vh;height:var(--tinggi-langit,100svh);overflow:visible;pointer-events:none;z-index:0;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
 .langit .bintang{position:absolute;top:-220px;left:0;width:100%;height:calc(100lvh + 220px);opacity:var(--bintang,.9);background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#fff,transparent),radial-gradient(1.5px 1.5px at 160px 60px,#fff,transparent),radial-gradient(1px 1px at 230px 170px,#fff,transparent),radial-gradient(1px 1px at 300px 90px,#fff,transparent);background-size:320px 220px}
 .langit .layer{position:absolute;left:0;right:0;bottom:0;width:100%}
 .langit .layer svg{display:block;width:100%;height:100%;overflow:visible}
@@ -426,7 +426,7 @@ html.langit-siap .langit .moon{transition:left 10s linear,top 10s linear,backgro
 .langit .m1{color:var(--m1,#3a1a78)}
 .langit .m2{color:var(--m2,#1e0828)}
 @media (max-width:600px){
-  .langit .m1,.langit .m2{bottom:calc(var(--tinggi-langit,100vh) * .06)}
+  .langit .m1,.langit .m2{bottom:calc(var(--tinggi-langit,100svh) * .06)}
   .langit .m1::after,.langit .m2::after{content:"";position:absolute;top:calc(100% - 1px);left:-100%;width:300%;height:50vh;background:currentColor}
 }
 
