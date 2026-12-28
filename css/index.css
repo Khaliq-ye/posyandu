@@ -12,8 +12,7 @@
 }
 
 body{margin:0}
-html{overscroll-behavior-y:none;-webkit-text-size-adjust:100%}
-body{overscroll-behavior-y:none}
+html{-webkit-text-size-adjust:100%}
 .hero{position:relative;height:100vh;height:100svh;overflow:hidden;contain:paint;background:var(--langit,linear-gradient(#050219 0%,#0e0838 50%,#2a1270 100%))}
 .layer{position:absolute;left:0;right:0;bottom:0;width:100%;will-change:transform;transform:translate3d(0,0,0);backface-visibility:hidden;pointer-events:none}
 .layer svg{display:block;width:100%;height:100%}
