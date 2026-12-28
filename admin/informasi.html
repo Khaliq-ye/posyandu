@@ -5,7 +5,7 @@
     <link rel="stylesheet" href="../css/global.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Berita</title>
+    <title>Informasi</title>
 </head>
 <body class="background">
 
@@ -14,14 +14,14 @@
   <div id="idc-menu" hidden><button type="button" onclick="location.href='galeri.html'">Foto kegiatan</button><button type="button" onclick="location.href='dusun.html'">Daftar dusun</button><button type="button" onclick="location.href='layanan.html'">Daftar layanan</button><button id="idc-logout">Keluar</button></div>
 </div></div>
 <main class="kelola" data-kelola="informasi">
-    <h1>Berita</h1>
+    <h1>Kelola Informasi</h1>
     <form id="form-kelola">
-        <label>Teks<textarea name="teks" rows="2" required></textarea></label>
+        <label>Deskripsi<textarea name="teks" rows="2" required></textarea></label>
         <label>Ditampilkan<select name="aktif"><option>Ya</option><option>Tidak</option></select></label>
         <div class="aksi"><button type="submit">Simpan</button><button type="button" id="batal">Batal</button></div>
     </form>
     <p id="pesan" role="status"></p>
-    <table><thead><tr><th>Teks</th><th>Ditampilkan</th><th>Aksi</th></tr></thead><tbody id="isi"></tbody></table>
+    <table><thead><tr><th>Deskripsi</th><th>Ditampilkan</th><th>Aksi</th></tr></thead><tbody id="isi"></tbody></table>
 </main>
 
     <nav class="tabbar"></nav>
