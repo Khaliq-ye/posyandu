@@ -427,15 +427,6 @@ html.langit-siap .langit .moon{transition:left 10s linear,top 10s linear,backgro
 body:has(section[data-halaman="index"]:not([hidden]))>.langit{display:none}
 @media print{.langit{display:none}}
 
-@media (pointer: coarse) {
-  .langit {
-    top: auto;
-    bottom: 0;
-    height: 100vh;
-    height: 100lvh;
-  }
-}
-
 .tabbar {
   --garis-bar: #ff7a1a;
   --tebal-bar: 2px;
