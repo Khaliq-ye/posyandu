@@ -16,6 +16,7 @@
   var tinggi = 0;
 
   function geser(y) { return "translate3d(0," + y.toFixed(2) + "px,0)"; }
+  return; // TES SEMENTARA, hapus setelah dicoba
 
   if (window.ScrollTimeline) {
     var timeline = new ScrollTimeline({ source: document.documentElement });
