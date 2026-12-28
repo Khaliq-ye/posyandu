@@ -458,3 +458,10 @@ body:has(section[data-halaman="index"]:not([hidden]))>.langit{display:none}
 .tabbar.mini .bubble.active {
   box-shadow: none;
 }
+
+@media screen and (min-width:700px){
+  html[data-tema="gelap"] .jadwal table{background:var(--permukaan);box-shadow:0 2px 10px rgba(0,0,0,.35)}
+}
+@media screen and (min-width:900px){
+  html[data-tema="gelap"] .kelola table{background:var(--permukaan);box-shadow:0 2px 10px rgba(0,0,0,.35)}
+}

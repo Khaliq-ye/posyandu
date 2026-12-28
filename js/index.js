@@ -312,8 +312,21 @@
   db.from("informasi").select("teks").eq("aktif", true).order("id", { ascending: false }).then(function (r) {
     if (r.error || !r.data.length) return;
     var teks = r.data.map(function (x) { return x.teks; }).join("   •   ");
-    $("berjalan-teks").textContent = teks;
-    $("berjalan").style.setProperty("--lama", Math.max(12, teks.length / 6) + "s");
-    $("berjalan").hidden = false;
+    var kotak = $("berjalan"), p = $("berjalan-teks");
+    p.textContent = "";
+    var satu = buat("span", teks), dua = buat("span", teks);
+    dua.setAttribute("aria-hidden", "true");
+    p.appendChild(satu);
+    p.appendChild(dua);
+    kotak.hidden = false;
+
+    var LAJU = 55;
+    function ukur() {
+      if (!kotak.clientWidth) return;
+      kotak.style.setProperty("--lebar", kotak.clientWidth + "px");
+      kotak.style.setProperty("--lama", (satu.getBoundingClientRect().width / LAJU) + "s");
+    }
+    if (window.ResizeObserver) new ResizeObserver(ukur).observe(kotak);
+    ukur();
   });
 })();
