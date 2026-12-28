@@ -17,7 +17,7 @@
 
   function geser(y) { return "translate3d(0," + y.toFixed(2) + "px,0)"; }
 
-    if (window.ScrollTimeline && !window.matchMedia("(pointer: coarse)").matches) {
+    if (window.ScrollTimeline) {
     var timeline = new ScrollTimeline({ source: document.documentElement });
     var animasi = [];
 
@@ -28,7 +28,7 @@
       animasi.forEach(function (a) { a.cancel(); });
       animasi = layers.map(function (l) {
         return l.el.animate(
-          { transform: [geser(0), geser(h * l.s)] },
+                    { transform: [geser(0), geser(h * l.s)] },
           { timeline: timeline, rangeStart: "0px", rangeEnd: h + "px", fill: "both" }
         );
       });
