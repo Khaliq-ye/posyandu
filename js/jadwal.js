@@ -1,4 +1,3 @@
-/* Jadwal untuk warga: tampil, filter, reset, cetak */
 (function () {
   var $ = function (i) { return document.getElementById(i); };
   var tabel = $("tabel-jadwal"), info = $("info-jadwal");

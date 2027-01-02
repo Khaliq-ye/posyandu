@@ -48,7 +48,7 @@
     return false;
   }
   function ubah(){rev++;kotor(true);clearTimeout(timer);timer=setTimeout(sinkron,800)}
-  function sinkron(){antre=antre.then(jalan).catch(function(e){console.error('Supabase:',e.message||e)})}
+  function sinkron(){antre=antre.then(jalan).then(function(){if(window.db)$('idc-stage').setAttribute('data-siap','1')}).catch(function(e){console.error('Supabase:',e.message||e)})}
   async function jalan(){
     if(!window.db)return;
     if(!uid){

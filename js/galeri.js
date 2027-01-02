@@ -1,4 +1,3 @@
-/* Halaman admin: unggah dan hapus foto kegiatan */
 (function () {
   var $ = function (i) { return document.getElementById(i); };
   var form = $("form-galeri"), isi = $("isi"), pesan = $("pesan");
@@ -20,7 +19,6 @@
     td.colSpan = 4; td.className = "kosong"; td.textContent = teks;
   }
 
-  // Foto diperkecil (sisi terpanjang 1280px) supaya hemat kuota dan penyimpanan
   function kecilkan(berkas) {
     return new Promise(function (selesai, gagal) {
       var img = new Image(), u = URL.createObjectURL(berkas);

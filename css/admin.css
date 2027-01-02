@@ -104,3 +104,7 @@ html:has(#idc-sheet.idc-on),body:has(#idc-sheet.idc-on){overflow:hidden;overscro
   .kelola th,.kelola td{display:table-cell;padding:10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--garis);font-size:14px}
   .kelola td[data-label]::before{content:none}
 }
+
+main[data-kelola="jadwal"] td button{white-space:nowrap}
+main[data-kelola="jadwal"] td:nth-child(-n+2){white-space:nowrap}
+main[data-kelola="jadwal"] td{overflow-wrap:break-word}
